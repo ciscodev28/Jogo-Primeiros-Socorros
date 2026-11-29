@@ -1,24 +1,59 @@
 // Sistema de Estado Global do Jogo
-// Armazena e gerencia o nome do jogador, erros, estrelas e progresso
+// Armazena, persiste (localStorage) e gerencia o nome do jogador, erros, estrelas e progresso
 
 class EstadoJogo {
   constructor() {
-    this.padraoNome = 'Castor';
+    this.padraoNome = 'Rosa';
     this.nome = this.padraoNome;
     this.errosC01 = 0;
     this.estrelasC01 = 0;
     this.dicaUsadaNaAcaoAtual = false;
     this.cenarioAtual = 'Cais';
     this.desafioConcluido = false;
+
+    // Carrega dados salvos assim que o jogo inicializa
+    this.carregarProgresso();
+  }
+
+  carregarProgresso() {
+    try {
+      const nomeSalvo = localStorage.getItem('player_name');
+      const estrelasSalvas = localStorage.getItem('stars_C0_1');
+
+      if (nomeSalvo && nomeSalvo.trim() !== '') {
+        this.nome = nomeSalvo.trim().substring(0, 12);
+      } else {
+        this.nome = this.padraoNome;
+      }
+
+      if (estrelasSalvas !== null && !isNaN(parseInt(estrelasSalvas, 10))) {
+        this.estrelasC01 = parseInt(estrelasSalvas, 10);
+        if (this.estrelasC01 > 0) {
+          this.desafioConcluido = true;
+        }
+      }
+    } catch (e) {
+      console.warn('Não foi possível acessar o localStorage:', e);
+    }
+  }
+
+  salvarProgresso() {
+    try {
+      localStorage.setItem('player_name', this.nome);
+      localStorage.setItem('stars_C0_1', String(this.estrelasC01));
+    } catch (e) {
+      console.warn('Não foi possível salvar no localStorage:', e);
+    }
   }
 
   setNome(novoNome) {
     if (!novoNome || typeof novoNome !== 'string' || novoNome.trim() === '') {
       this.nome = this.padraoNome;
     } else {
-      // Limita em até 15 caracteres conforme especificado
-      this.nome = novoNome.trim().substring(0, 15);
+      // Limita entre 2 e 12 caracteres
+      this.nome = novoNome.trim().substring(0, 12);
     }
+    this.salvarProgresso();
     return this.nome;
   }
 
@@ -34,7 +69,7 @@ class EstadoJogo {
 
   resetarDesafioC01() {
     this.errosC01 = 0;
-    this.estrelasC01 = 0;
+    // Mantém o recorde de estrelas salvo ou reseta apenas a tentativa atual
     this.dicaUsadaNaAcaoAtual = false;
     this.desafioConcluido = false;
   }
@@ -67,9 +102,12 @@ class EstadoJogo {
   }
 
   salvarEstrelas(totalErros = this.errosC01) {
-    this.estrelasC01 = this.calcularEstrelas(totalErros);
+    const novasEstrelas = this.calcularEstrelas(totalErros);
+    // Salva a maior pontuação alcançada pelo jogador (ou substitui pelo resultado atual)
+    this.estrelasC01 = Math.max(this.estrelasC01, novasEstrelas);
     this.desafioConcluido = true;
-    return this.estrelasC01;
+    this.salvarProgresso();
+    return novasEstrelas;
   }
 }
 

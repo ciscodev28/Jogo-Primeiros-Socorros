@@ -1,6 +1,7 @@
 // Castor Rosa: As Três Ilhas do Socorro
 // Ponto de entrada do jogo (Phaser 3 - 1280x720 | Pixel Art)
 
+import { CenaLogin } from './scenes/Login.js';
 import { CenaPrologo } from './scenes/Prologo.js';
 import { CenaCais } from './scenes/Cais.js';
 import { CenaLarGirassol } from './scenes/LarGirassol.js';
@@ -25,6 +26,7 @@ const config = {
     }
   },
   scene: [
+    CenaLogin,
     CenaPrologo,
     CenaCais,
     CenaLarGirassol,
