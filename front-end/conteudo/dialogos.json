@@ -1,0 +1,88 @@
+{
+  "prologo": [
+    {
+      "falante": "Narrador",
+      "texto": "O dia mal tinha começado quando o castor abriu os olhos. O céu era de um azul lavado, o cheiro era de maresia e de pão fresco, e a primeira coisa que sentiu foi o chão de madeira úmida de um cais."
+    },
+    {
+      "falante": "Narrador",
+      "texto": "Olhou para as patas, rosadas como algodão-doce, e para a cauda larga, também rosa. Tentou se lembrar do próprio nome... nada! A cabeça era como uma lousa limpa."
+    },
+    {
+      "falante": "Dona Jacira",
+      "texto": "Ora, veja só! Alguém acordou! Não precisa se assustar, pequeno. Você está seguro no Cais da Cidade. Você tem nome, querido?"
+    },
+    {
+      "falante": "Castor",
+      "texto": "Eu... eu não sei. Não consigo me lembrar de nada."
+    },
+    {
+      "falante": "Dona Jacira",
+      "texto": "Então vamos resolver isso agora mesmo! Que nome você gostaria de usar enquanto a sua memória não volta?"
+    }
+  ],
+  "pos_nome": [
+    {
+      "falante": "Dona Jacira",
+      "texto": "{NOME}… Que belo nome! Combina perfeitamente com você. Eu sou a Dona Jacira e cuido do Lar Girassol, nosso acolhedor abrigo."
+    },
+    {
+      "falante": "Dona Jacira",
+      "texto": "Fique à vontade para caminhar pelo Cais ou atravessar o portão à direita para conhecer o Lar Girassol. Use as setas ou as teclas WASD para andar!"
+    }
+  ],
+  "encontro_pipa": [
+    {
+      "falante": "Pipa",
+      "texto": "É ele! É o castor rosa! Socorro, olhe aqui!"
+    },
+    {
+      "falante": "Pipa",
+      "texto": "*Tropeça numa tábua molhada* Ai, ai, ai! Ai meu cotovelo! Como arde e dói!"
+    },
+    {
+      "falante": "Dona Jacira",
+      "texto": "{NOME}, venha cá, olhe e aprenda com atenção. Isto é um machucado leve de raspão, e dá para cuidar dele com muita calma e segurança."
+    },
+    {
+      "falante": "Capitã Aurora",
+      "texto": "Atenção a todos! Eu sou a Capitã Aurora, do Corpo de Bombeiros. Antes de qualquer atitude, vamos analisar a situação passo a passo."
+    },
+    {
+      "falante": "Capitã Aurora",
+      "texto": "{NOME}, você está pronto para ajudar a nossa amiga Pipa a cuidar desse cotovelo ralado?"
+    }
+  ],
+  "lar_girassol": [
+    {
+      "falante": "Dona Jacira",
+      "texto": "Bem-vindo ao Lar Girassol, {NOME}! Sinta o cheirinho gostoso de bolo e canela vindo da cozinha."
+    },
+    {
+      "falante": "Dona Jacira",
+      "texto": "Quando estiver pronto, volte ao Cais para conferir a brisa do mar e encontrar seus novos amigos da Ilha."
+    }
+  ],
+  "pos_desafio": [
+    {
+      "falante": "Capitã Aurora",
+      "texto": "Excelente trabalho, {NOME}! Você manteve a calma, higienizou o machucado corretamente com água e sabão e colocou um curativo limpo."
+    },
+    {
+      "falante": "Capitã Aurora",
+      "texto": "Você sabia que o quartel tem um Programa Mirim de Primeiros Socorros? Ele ensina como reconhecer o perigo, manter a segurança e pedir ajuda rápida."
+    },
+    {
+      "falante": "Capitã Aurora",
+      "texto": "Você demonstrou postura de um verdadeiro socorrista! Gostaria de se juntar ao nosso treinamento e se tornar um aprendiz oficial?"
+    },
+    {
+      "falante": "{NOME}",
+      "texto": "Com certeza, Capitã! Eu quero aprender a cuidar e salvar vidas!"
+    },
+    {
+      "falante": "Dona Jacira",
+      "texto": "Que orgulho de você, {NOME}! Vamos ver quantas estrelas de dedicação você conquistou neste primeiro desafio!"
+    }
+  ]
+}

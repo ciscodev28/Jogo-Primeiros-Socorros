@@ -1,0 +1,80 @@
+{
+  "titulo": "O cotovelo de Pipa",
+  "codigo": "C0.1",
+  "vitima": "Pipa",
+  "instrutora": "Capitã Aurora",
+  "acoes": [
+    {
+      "enunciado": "O que {NOME} deve fazer primeiro ao ver a amiga machucada?",
+      "dica": "Em acidentes leves, mantenha a calma, avalie o machucado e peça a orientação de um adulto. Nunca use substâncias inadequadas!",
+      "opcoes": [
+        {
+          "id": "1_a",
+          "texto": "Pede para Pipa se levantar e correr de novo",
+          "correta": false,
+          "consequencia": "Pipa se machuca ainda mais com o esforço e chora mais forte! Sempre pare e avalie com calma."
+        },
+        {
+          "id": "1_b",
+          "texto": "Fica calmo, olha o machucado e chama um adulto",
+          "correta": true,
+          "consequencia": "Muito bem! Manter a calma e chamar um adulto responsável é o primeiro passo para a segurança."
+        },
+        {
+          "id": "1_c",
+          "texto": "Sopra e esfrega terra no corte",
+          "correta": false,
+          "consequencia": "A terra contém micróbios perigosos que entram no machucado e causam infecção!"
+        }
+      ]
+    },
+    {
+      "enunciado": "Como limpar o machucado de Pipa com segurança?",
+      "dica": "Ferimentos leves com pele ralada devem ser lavados suavemente apenas com água corrente e sabão neutro.",
+      "opcoes": [
+        {
+          "id": "2_a",
+          "texto": "Lavar com água corrente e sabão",
+          "correta": true,
+          "consequencia": "Perfeito! Água e sabão limpam a ferida sem agredir a pele nem reter calor."
+        },
+        {
+          "id": "2_b",
+          "texto": "Passar manteiga",
+          "correta": false,
+          "consequencia": "A manteiga retém calor, engordura a pele e atrai sujeira para dentro da ferida!"
+        },
+        {
+          "id": "2_c",
+          "texto": "Cobrir com curativo sem lavar antes",
+          "correta": false,
+          "consequencia": "Cobrir sem lavar deixa a sujeira presa embaixo do curativo, facilitando infecções!"
+        }
+      ]
+    },
+    {
+      "enunciado": "E depois de fazer a limpeza adequada, o que fazer?",
+      "dica": "Depois de higienizado, o local deve ser protegido contra atrito e poeira com um curativo limpo.",
+      "opcoes": [
+        {
+          "id": "3_a",
+          "texto": "Deixar aberto ao sol",
+          "correta": false,
+          "consequencia": "A poeira do vento e as bactérias podem entrar livremente na ferida aberta!"
+        },
+        {
+          "id": "3_b",
+          "texto": "Furar com um graveto",
+          "correta": false,
+          "consequencia": "Furar com graveto machuca muito mais a pele e causa infecções graves!"
+        },
+        {
+          "id": "3_c",
+          "texto": "Cobrir com curativo limpo",
+          "correta": true,
+          "consequencia": "Excelente! O curativo limpo protege o cotovelo de Pipa enquanto a pele se recupera."
+        }
+      ]
+    }
+  ]
+}
